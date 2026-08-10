@@ -1,0 +1,29 @@
+# Keil build output
+firmware/OBJ/
+firmware/Objects/
+firmware/Listings/
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.crf
+*.dep
+*.lst
+
+# Keil/J-Link user state
+*.uvoptx
+*.uvgui*
+firmware/USER/JLinkLog.txt
+firmware/USER/JLinkSettings.ini
+firmware/USER/EventRecorderStub.scvd
+firmware/USER/DebugConfig/
+
+# General temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
